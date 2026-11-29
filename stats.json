@@ -1,12 +1,12 @@
 {
-  "totalSolved": 69,
+  "totalSolved": 70,
   "currentStreak": 1,
   "maxStreak": 3,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 21,
-    "medium": 39,
+    "medium": 40,
     "hard": 9,
     "basic": 0
   },
@@ -79,7 +79,8 @@
     "LeetCode_Unique_Binary_Search_Trees": true,
     "LeetCode_Interleaving_String": true,
     "LeetCode_Distinct_Subsequences": true,
-    "LeetCode_Combination_Sum_II": true
+    "LeetCode_Combination_Sum_II": true,
+    "LeetCode_Subsets": true
   },
   "activityHistory": {
     "2026-08-17": 1,
@@ -107,9 +108,10 @@
     "2026-10-29": 6,
     "2026-11-04": 3,
     "2026-11-18": 9,
-    "2026-11-29": 1
+    "2026-11-29": 2
   },
   "todayProblems": [
-    "Combination Sum II"
+    "Combination Sum II",
+    "Subsets"
   ]
 }
