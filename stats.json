@@ -1,12 +1,12 @@
 {
-  "totalSolved": 68,
+  "totalSolved": 69,
   "currentStreak": 1,
   "maxStreak": 3,
-  "lastSyncDate": "2026-11-18",
-  "todayCount": 9,
+  "lastSyncDate": "2026-11-29",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 21,
-    "medium": 38,
+    "medium": 39,
     "hard": 9,
     "basic": 0
   },
@@ -78,7 +78,8 @@
     "LeetCode_Unique_Binary_Search_Trees_II": true,
     "LeetCode_Unique_Binary_Search_Trees": true,
     "LeetCode_Interleaving_String": true,
-    "LeetCode_Distinct_Subsequences": true
+    "LeetCode_Distinct_Subsequences": true,
+    "LeetCode_Combination_Sum_II": true
   },
   "activityHistory": {
     "2026-08-17": 1,
@@ -105,17 +106,10 @@
     "2026-10-24": 2,
     "2026-10-29": 6,
     "2026-11-04": 3,
-    "2026-11-18": 9
+    "2026-11-18": 9,
+    "2026-11-29": 1
   },
   "todayProblems": [
-    "Unique Paths",
-    "Unique Paths II",
-    "Minimum Path Sum",
-    "Maximal Rectangle",
-    "Scramble String",
-    "Unique Binary Search Trees II",
-    "Unique Binary Search Trees",
-    "Interleaving String",
-    "Distinct Subsequences"
+    "Combination Sum II"
   ]
 }
