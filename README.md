@@ -71,3 +71,4 @@
 | 69 | [Combination Sum II](./LeetCode/Medium/Combination%20Sum%20II) | [LeetCode](https://leetcode.com/problems/combination-sum-ii/) | Medium | 29 Nov 2026 | 10:52 am |
 | 70 | [Subsets](./LeetCode/Medium/Subsets) | [LeetCode](https://leetcode.com/problems/subsets/) | Medium | 29 Nov 2026 | 12:38 pm |
 | 71 | [Construct Binary Tree from Preorder and Inorder Traversal](./LeetCode/Medium/Construct%20Binary%20Tree%20from%20Preorder%20and%20Inorder%20Traversal) | [LeetCode](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | 08 Dec 2026 | 10:49 pm |
+| 72 | [Construct Binary Tree from Inorder and Postorder Traversal](./LeetCode/Medium/Construct%20Binary%20Tree%20from%20Inorder%20and%20Postorder%20Traversal) | [LeetCode](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | 08 Dec 2026 | 10:50 pm |
