@@ -75,3 +75,4 @@
 | 73 | [Convert Sorted List to Binary Search Tree](./LeetCode/Medium/Convert%20Sorted%20List%20to%20Binary%20Search%20Tree) | [LeetCode](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium | 08 Dec 2026 | 10:50 pm |
 | 74 | [Sort List](./LeetCode/Medium/Sort%20List) | [LeetCode](https://leetcode.com/problems/sort-list/) | Medium | 08 Dec 2026 | 10:50 pm |
 | 75 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 08 Dec 2026 | 10:51 pm |
+| 76 | [Pow(x, n)](./LeetCode/Medium/Pow(x%2C%20n)) | [LeetCode](https://leetcode.com/problems/powx-n/) | Medium | 08 Dec 2026 | 10:51 pm |
