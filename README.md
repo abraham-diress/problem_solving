@@ -78,3 +78,4 @@
 | 76 | [Pow(x, n)](./LeetCode/Medium/Pow(x%2C%20n)) | [LeetCode](https://leetcode.com/problems/powx-n/) | Medium | 08 Dec 2026 | 10:51 pm |
 | 77 | [Reverse Linked List](./LeetCode/Easy/Reverse%20Linked%20List) | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) | Easy | 08 Dec 2026 | 10:51 pm |
 | 78 | [Decode String](./LeetCode/Medium/Decode%20String) | [LeetCode](https://leetcode.com/problems/decode-string/) | Medium | 08 Dec 2026 | 10:51 pm |
+| 79 | [Swap Nodes in Pairs](./LeetCode/Medium/Swap%20Nodes%20in%20Pairs) | [LeetCode](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | 08 Dec 2026 | 10:52 pm |
