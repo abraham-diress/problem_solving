@@ -1,12 +1,12 @@
 {
-  "totalSolved": 79,
+  "totalSolved": 80,
   "currentStreak": 1,
   "maxStreak": 3,
   "lastSyncDate": "2026-12-08",
-  "todayCount": 9,
+  "todayCount": 10,
   "difficultyCounts": {
     "easy": 23,
-    "medium": 47,
+    "medium": 48,
     "hard": 9,
     "basic": 0
   },
@@ -89,7 +89,8 @@
     "LeetCode_Pow(x,_n)": true,
     "LeetCode_Reverse_Linked_List": true,
     "LeetCode_Decode_String": true,
-    "LeetCode_Swap_Nodes_in_Pairs": true
+    "LeetCode_Swap_Nodes_in_Pairs": true,
+    "LeetCode_Find_Kth_Bit_in_Nth_Binary_String": true
   },
   "activityHistory": {
     "2026-08-17": 1,
@@ -118,7 +119,7 @@
     "2026-11-04": 3,
     "2026-11-18": 9,
     "2026-11-29": 2,
-    "2026-12-08": 9
+    "2026-12-08": 10
   },
   "todayProblems": [
     "Construct Binary Tree from Preorder and Inorder Traversal",
@@ -129,6 +130,7 @@
     "Pow(x, n)",
     "Reverse Linked List",
     "Decode String",
-    "Swap Nodes in Pairs"
+    "Swap Nodes in Pairs",
+    "Find Kth Bit in Nth Binary String"
   ]
 }
