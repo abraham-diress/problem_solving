@@ -77,3 +77,4 @@
 | 75 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 08 Dec 2026 | 10:51 pm |
 | 76 | [Pow(x, n)](./LeetCode/Medium/Pow(x%2C%20n)) | [LeetCode](https://leetcode.com/problems/powx-n/) | Medium | 08 Dec 2026 | 10:51 pm |
 | 77 | [Reverse Linked List](./LeetCode/Easy/Reverse%20Linked%20List) | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) | Easy | 08 Dec 2026 | 10:51 pm |
+| 78 | [Decode String](./LeetCode/Medium/Decode%20String) | [LeetCode](https://leetcode.com/problems/decode-string/) | Medium | 08 Dec 2026 | 10:51 pm |
