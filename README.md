@@ -74,3 +74,4 @@
 | 72 | [Construct Binary Tree from Inorder and Postorder Traversal](./LeetCode/Medium/Construct%20Binary%20Tree%20from%20Inorder%20and%20Postorder%20Traversal) | [LeetCode](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | 08 Dec 2026 | 10:50 pm |
 | 73 | [Convert Sorted List to Binary Search Tree](./LeetCode/Medium/Convert%20Sorted%20List%20to%20Binary%20Search%20Tree) | [LeetCode](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium | 08 Dec 2026 | 10:50 pm |
 | 74 | [Sort List](./LeetCode/Medium/Sort%20List) | [LeetCode](https://leetcode.com/problems/sort-list/) | Medium | 08 Dec 2026 | 10:50 pm |
+| 75 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 08 Dec 2026 | 10:51 pm |
